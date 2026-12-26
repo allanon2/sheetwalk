@@ -15,7 +15,7 @@ the upper left.*
 |---|---|
 | **New here** | the windings one by one, each from end to end of its scroll, with its number, and at every point how sure that number is |
 | **Letters** | on PHerc. 0125, a scroll of the Grand Prize of which we know no published reading, open detectors show lines on nine neighbouring windings, a sheet of 1.0 m, and at the clearest places whole lines of [shapes of Greek letters](#letters-on-pherc-0125), five detectors alike |
-| **Used by others** | [scrollread](https://github.com/phantom755/scrollread) by phantom755 has looked for ink on all 2,092 windings of our first release. Where people have marked the ink, it finds it on our windings nearly as well as on the surfaces that they traced by hand. [ArcheyChen](https://github.com/ArcheyChen/herculaneum-first-pass-sheets) has unrolled eight more scrolls with sheetwalk: 962 windings, 8.1 m². [winding-join](https://github.com/phantom755/winding-join), by phantom755 too, makes one surface of two neighbouring windings of ours where a passage crosses from one to the other ([more](#how-right-is-it)) |
+| **Used by others** | [scrollread](https://github.com/phantom755/scrollread) by phantom755 has looked for ink on all 2,092 windings of our first release. Where people have marked the ink, it finds it on our windings nearly as well as on the surfaces that they traced by hand. [ArcheyChen](https://github.com/ArcheyChen/herculaneum-first-pass-sheets) has unrolled eight more scrolls with sheetwalk: 962 windings, 8.1 m². [winding-join](https://github.com/phantom755/winding-join), by phantom755 too, makes one surface of two neighbouring windings of ours where a passage crosses from one to the other. [jury](https://github.com/RaduGoga/jury) by RaduGoga joins our count with those of three others ([more](#how-right-is-it)) |
 | **How right** | by 10,153 patches of [ATLAS-15k](https://huggingface.co/datasets/Qualzz20/ATLAS-15k) on 16 scrolls: where the confidence is 80 % or more, 98.2 % of the points have the winding of the rest of their patch (by chance 73 %). That is nearly a quarter of the papyrus, and the files say which |
 | **Beside the team's spiral fit** | measured by another author: [spiral-fit-repair](https://github.com/TAUIL-Abd-Elilah/spiral-fit-repair) follows 92 m of fibres that people traced on three scrolls. A fibre runs in one sheet; of their length 45 % stays within a quarter of a winding with sheetwalk, 35 % with a fit by the team's recipe, which is behind on each of the nine parts. Between published segments of PHerc. 0139 that lie 35 windings apart our count is right on 91 % of the lines, that of the fit on none ([more](#how-right-is-it)) |
 | **Beside HerculeX** | on the ten scrolls that both have, 84.7 % of the points of such patches lie within 4 voxels of one of our windings (82.5 to 86.3, by chance 54 %), 70.3 % within 4 voxels of its strip (68.3 to 72.2, by chance 43 %) |
@@ -187,8 +187,26 @@ holds eight scrolls that our release does not have, unrolled with sheetwalk: 962
 25 degrees at 79 to 95 % of the points. In the same blocks of three of these scrolls HerculeX follows the layers equally
 well, but there 64 to 68 % of the papyrus has a sheet, with sheetwalk 73 to 83 %. What went wrong is there, too: on PHerc.
 483A and 490A the count did not hang together, so their numbers are labels only, PHerc. 490B failed, and with 16 threads the
-last step of `unroll` ran out of memory. For that ArcheyChen has sent
-[a repair](https://github.com/musicowololo-source/sheetwalk/pull/1).
+last step of `unroll` ran out of memory. ArcheyChen has sent
+[the repair for that](https://github.com/musicowololo-source/sheetwalk/pull/1) as well; it is in the program since 26 December.
+
+[jury](https://github.com/RaduGoga/jury) by RaduGoga (26 December) joins the published counts of four projects into one. On five
+slabs of PHerc. Paris 4 that had no part in its settings, the share of pairs of marks with the right number of windings between
+them, by its own reading, where a pair without an answer counts as wrong:
+
+| marks made by people | sheetwalk | turncount | voluta-paris4 | scrollturns | the four joined |
+|---|---:|---:|---:|---:|---:|
+| counted rows | **85.3 %** | 73.7 % | 85.1 % | 77.5 % | 87.9 % |
+| verified patches | **85.4 %** | 69.4 % | 83.4 % | 80.3 % | 92.1 % |
+| strips on one sheet | 92.0 % | 74.7 % | **93.5 %** | 82.1 % | 96.6 % |
+| fibres | 47.8 % | 32.1 % | **54.2 %** | 44.7 % | 58.3 % |
+
+On PHerc. 0139, where voluta is the best of its four and sheetwalk the second, joining gains less than one point. jury also
+publishes how many turns the joined count adds at each point of our surfaces, and that shows where our count drifts. On PHerc.
+Paris 4 (slices 6000 to 18000) hardly anything changes up to our winding 55; from about 61 on most points need one turn more,
+from about 98 on two. The only two counted rows that cross these places agree: ours is two or more short there. On PHerc. 0139
+(slices 1200 to 8400) hardly anything changes up to about 65; from 68 on most points need one turn less, from 87 on two, near
+the rim up to five. So trust the order of windings that lie close together, not a difference of numbers across those places.
 
 Four more projects have measured our windings with programs of their own.
 [spiral-fit-repair](https://github.com/TAUIL-Abd-Elilah/spiral-fit-repair) by TAUIL-Abd-Elilah (version 1.2, 26 December)
