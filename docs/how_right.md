@@ -16,6 +16,7 @@ version, and what five other projects have measured on our windings with program
 - [Letters that were read there before](#letters-that-were-read-there-before), [shapes of letters on PHerc.
   0125](pherc0125.md), of which we know no reading, and [where to look first](#where-to-look-first)
 - [All scrolls, by the scan alone](#all-scrolls-by-the-scan-alone)
+- [Where the count drifts, and why](drift.md)
 - [The programs that repeat these tests](#the-programs-that-repeat-these-tests)
 
 ## What the numbers mean

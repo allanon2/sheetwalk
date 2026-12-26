@@ -207,6 +207,7 @@ Paris 4 (slices 6000 to 18000) hardly anything changes up to our winding 55; fro
 from about 98 on two. The only two counted rows that cross these places agree: ours is two or more short there. On PHerc. 0139
 (slices 1200 to 8400) hardly anything changes up to about 65; from 68 on most points need one turn less, from 87 on two, near
 the rim up to five. So trust the order of windings that lie close together, not a difference of numbers across those places.
+[Why it drifts, how often each kind of link is wrong, and which repairs did not work](docs/drift.md).
 
 Four more projects have measured our windings with programs of their own.
 [spiral-fit-repair](https://github.com/TAUIL-Abd-Elilah/spiral-fit-repair) by TAUIL-Abd-Elilah (version 1.2, 26 December)
