@@ -21,6 +21,7 @@ the upper left.*
 | **Beside HerculeX** | on the ten scrolls that both have, 84.7 % of the points of such patches lie within 4 voxels of one of our windings (82.5 to 86.3, by chance 54 %), 70.3 % within 4 voxels of its strip (68.3 to 72.2, by chance 43 %) |
 | **Beside the team's winding model** | on rows of sheets that people counted on PHerc. Paris 4, our number is right for 93.5 % of 3,317 pairs (90.0 to 96.2, by chance 23 %), the model's for 86.7 % (83.0 to 89.8), and as often as ours where three or more of its rays agree. These are its published rays, of the model of August as far as we can tell; [ToukoUrsin](https://github.com/ToukoUrsin/wsm-v3-bridge) finds the one of December level with them on neighbouring windings. Both know this scroll |
 | **Beside turncount** | on 2 million points of patches that people verified on PHerc. Paris 4, the right winding lies within 4 voxels for 80.6 % with ours (by chance 23 %), for 54.1 % with its turns (17 %). On the rows that people counted both numbers are right equally often, and where the two agree and `certify` confirms both, for 99.9 % of 6,301 pairs ([more](docs/how_right.md#beside-turncount)) |
+| **Beside other new programs** | measured by another author: on hand-traced segments at two heights of PHerc. Paris 4 that [SpiraFolia](https://github.com/saksham-loonker/SpiraFolia) had not used for its settings, 97.9 and 96.5 % of the points with a surface lie on the right turn with sheetwalk, 95.1 and 93.6 % with its own program, 94.3 and 93.9 % with turncount. On PHerc. 0139 its own is ahead, 91.5 to 88.8 % ([more](#how-right-is-it)) |
 | **Open one** | [in VC3D, in five steps](#open-a-winding-in-vc3d); its own renderer draws them as they are, tried on three scrolls |
 | **Begin here** | [the surest place of every winding](docs/windings.csv), and the [table of all scrolls](#all-scrolls) |
 | **Make them yourself** | [four commands](#the-commands); PHerc. Paris 4 takes two hours on four processor cores |
@@ -209,7 +210,7 @@ from about 98 on two. The only two counted rows that cross these places agree: o
 the rim up to five. So trust the order of windings that lie close together, not a difference of numbers across those places.
 [Why it drifts, how often each kind of link is wrong, and which repairs did not work](docs/drift.md).
 
-Four more projects have measured our windings with programs of their own.
+Five more projects have measured our windings with programs of their own.
 [spiral-fit-repair](https://github.com/TAUIL-Abd-Elilah/spiral-fit-repair) by TAUIL-Abd-Elilah (version 1.2, 26 December)
 compares them with the team's own way, the spiral fit, on fibres that people traced. A fibre runs in one sheet: how much of its
 length stays within a quarter of a winding? The sums over the parts are ours, by length:
@@ -243,6 +244,20 @@ Its turns also keep single papyrus fibres better: 51 % of their length within a 
 PHerc. 0332 on our surface of the right turn, 70.3 % on that of the published fit, and 88.9 % on its own. On fibres of PHerc.
 Paris 4 ours and its are level (55.0 %, and 54.7 to 59.6 %), behind the team's newest fit, which has read these fibres
 (70.4 %). These two projects run the team's winding model of December on a graphics card; sheetwalk needs none.
+
+[SpiraFolia](https://github.com/saksham-loonker/SpiraFolia) by saksham-loonker (its version 0.5.0, 27 December) scores the
+surfaces that three programs have written by one rule. Of the points on segments that people traced, how many have a surface
+within 3 voxels that lies on the right turn? As a share of the points that have a surface so near, in brackets of all points:
+
+| | sheetwalk | foliation (SpiraFolia) | turncount |
+|---|---:|---:|---:|
+| PHerc. Paris 4, slices 15232 to 16000 | **97.9 %** (77.9) | 95.1 % (75.1) | 94.3 % (68.8) |
+| PHerc. Paris 4, slices 13824 to 14592 | **96.5 %** (74.6) | 93.6 % (72.8) | 93.9 % (67.5) |
+| PHerc. 0139, slices 3072 to 7936 | 88.8 % (60.1) | **91.5 %** (68.4) | 61.6 % (40.5) |
+
+The two heights of PHerc. Paris 4 had no part in the settings of foliation. At the two where these were chosen it is about one
+point ahead of ours. On PHerc. 0139 nearly all errors of the three are off by one turn, and where foliation and ours both have
+a surface they give it the same number at 95.5 % of the points.
 
 [vesuvius-wraps](https://github.com/axquiles/vesuvius-wraps) by axquiles compares on 3,072 slices of PHerc. Paris 4, where
 both have a number. Of 6,509 pairs of points that people counted, our number is right for 93.5 % and its own for 94.4 %, a
@@ -449,6 +464,9 @@ PHerc. 0332 without annotations. We have not run a fit of a whole scroll.
   nothing from people came out better with it than with the store of the team's network.
 - [spiral-fit-repair](https://github.com/TAUIL-Abd-Elilah/spiral-fit-repair) by TAUIL-Abd-Elilah finds where a spiral fit runs
   on the wrong winding and moves it back; all of PHerc. 1451 is done.
+- [SpiraFolia](https://github.com/saksham-loonker/SpiraFolia) by saksham-loonker (25 to 27 December) numbers the pieces of a
+  surface prediction with one minimum cut, whose optimum it certifies, and flattens every turn piece by piece. A band of
+  PHerc. 0139 and four of Paris 4 are done, and it [has measured sheetwalk](#how-right-is-it) beside its own.
 - [layercount](https://github.com/arandomhooman/layercount) by arandomhooman numbers all sheets around one click and lays the
   clicked one flat, a few square centimetres at a time, on a processor alone, and writes pairs of windings for the spiral fit.
 - [scrollread](https://github.com/phantom755/scrollread) by phantom755 looks for ink on every winding of a whole scroll on a
@@ -456,6 +474,8 @@ PHerc. 0332 without annotations. We have not run a fit of a whole scroll.
   [winding-join](https://github.com/phantom755/winding-join) by the same author, which joins two of them where a passage
   crosses. [herculaneum-first-pass-sheets](https://github.com/ArcheyChen/herculaneum-first-pass-sheets) by ArcheyChen has
   run the program itself on eight more scrolls, and has a tool that repairs a sheet where it jumps to its neighbour.
+- [UrimAndThummim](https://github.com/StewartSethA/UrimAndThummim-PHerc0125) by Seth Stewart (26 December) shows lines of
+  letters on another place of PHerc. 0125 than [ours](#letters-on-pherc-0125), on windings of a spiral fit of the whole scroll.
 - [InkTab](https://github.com/pifulicaa/inktab) by pifulicaa looks for ink in a browser, without any installation. It reads
   tifxyz surfaces such as ours, [for example these](docs/pherc0125.md#see-it-in-your-browser).
 - [lattice-unroll](https://github.com/mrwatts88/lattice-unroll) by Matt Watts gives whole surface tracks an
